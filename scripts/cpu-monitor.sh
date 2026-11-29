@@ -20,13 +20,13 @@ then
     sleep 15
    if [[ $cpu -ge 50 && $cpuusagecount == 3 ]];
     then
-        echo -e "Subject: CPU-STATE\n\nyour cpu load is high $cpu %  " | msmtp taliyandeepak10@gmail.com
+        echo -e "Subject: CPU-STATE\n\nyour cpu load is high $cpu %  " | msmtp yourgmail@gmail.com
    fi
 
 elif [[ $cpu -lt 50 && $cpuusagecount -gt 0 ]];
  then
 	
-        echo  -e "Subject: CPU-STATE\n\nits normal now $cpu % " | msmtp taliyandeepak10@gmail.com
+        echo  -e "Subject: CPU-STATE\n\nits normal now $cpu % " | msmtp yourgmail@gmail.com
         cpuusagecount=0
 fi
 done
