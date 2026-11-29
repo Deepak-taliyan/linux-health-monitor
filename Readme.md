@@ -71,6 +71,10 @@ Configure MSMTP with your SMTP provider and email credentials.
 1. vim .msmtprc
 ## then configure this  
 
+
+### 3. Add the Following Configuration
+
+```bash
 defaults
 auth on
 tls on
@@ -86,6 +90,14 @@ user your-email@gmail.com
 password YOUR_GMAIL_APP_PASSWORD
 
 account default : gmail
+```
+
+**Note:**
+- Replace `your-email@gmail.com` with your Gmail address.
+- Replace `YOUR_GMAIL_APP_PASSWORD` with your Gmail App Password.
+- Enable 2-Step Verification on your Google account to generate an App Password.
+- Never use your regular Gmail password.
+
  
 
 # then add destination mail into your scripts
