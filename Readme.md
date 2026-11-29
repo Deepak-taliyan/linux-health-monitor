@@ -68,6 +68,26 @@ sudo apt install sysstat msmtp -y
 ### 4. Configure Email Notifications
 
 Configure MSMTP with your SMTP provider and email credentials.
+1. vim .msmtprc
+## then configure this  
+defaults
+auth on
+tls on
+tls_starttls on
+tls_trust_file /etc/ssl/certs/ca-certificates.crt
+logfile ~/.msmtp.log
+
+account gmail
+host smtp.gmail.com
+port 587
+from your-email@gmail.com
+user your-email@gmail.com
+password YOUR_GMAIL_APP_PASSWORD
+
+account default : gmail
+ 
+
+# then add destination mail into your scripts
 add your email into scripts where you want to send alert 
 
 
