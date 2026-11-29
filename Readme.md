@@ -42,7 +42,7 @@ linux-resource-monitoring/
 │   └── recovery-alert.png
 │
 ├── README.md
-└── .gitignore
+
 ```
 
 ## ⚙️ Installation and Setup
