@@ -18,12 +18,12 @@ then
 
         if [[ $memused -gt 50 && $memcount == 3 ]];
         then
-                echo -e "Subject: RAM-STATE\n\nhigh ram usage  $memused %   " | msmtp taliyandeepak10@gmail.com
+                echo -e "Subject: RAM-STATE\n\nhigh ram usage  $memused %   " | msmtp yourgmail@gmail.com
         fi
 
 elif [[ $memused -lt 50 && $memcount -gt 0 ]];
 then
-        echo -e "Subject: RAM-STATE\n\nram is normal  $memused %" | msmtp taliyandeepak10@gmail.com
+        echo -e "Subject: RAM-STATE\n\nram is normal  $memused %" | msmtp yourgmail@gmail.com
         memcount=0
 
 fi
