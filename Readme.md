@@ -70,6 +70,7 @@ sudo apt install sysstat msmtp -y
 Configure MSMTP with your SMTP provider and email credentials.
 1. vim .msmtprc
 ## then configure this  
+
 defaults
 auth on
 tls on
