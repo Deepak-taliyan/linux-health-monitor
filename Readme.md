@@ -68,6 +68,7 @@ sudo apt install sysstat msmtp -y
 ### 4. Configure Email Notifications
 
 Configure MSMTP with your SMTP provider and email credentials.
+add your email into scripts where you want to send alert 
 
 
 
